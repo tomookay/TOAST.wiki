@@ -40,7 +40,7 @@ Once the fault has been rectified, the station can still be tested in manual mod
 ![image](https://github.com/tommmooooooo/transline2003/assets/144595622/5227e624-cdec-4c9f-b3ff-f315884ba47d)
 
 
-Each station has a home status. This is generally used to define all actuators in a returned position, however there are some exceptions, for example where a shotbolt is advanced to keep a assembly retained for safety reasons.
+Each station has a home status. This is generally used to define all actuators in a returned position, however there are some exceptions, for example where a shotbolt is advanced to keep an assembly retained for safety reasons.
 
 This is used for starting and stopping a sequence, e.g. only starting Auto Cycling from Home position, Returning all motions to the home position, and generally having a starting point for a sequence. 
 
