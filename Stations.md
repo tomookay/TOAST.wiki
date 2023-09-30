@@ -15,3 +15,25 @@ The MotionRow is used in the station manual mode to group motions in a process o
 Each MotionRow is ordered to be pressed as a button down the left and side of the screen with numeric order (1,2,3,4,5,6). This allows the machine to advance into its most possible "Advanced" state. To return the station to its Home position (Returned, Safe) all the buttons on the right hand side are pressed (7,8,9,10,11,12)
 
 The example shown above is in Station 1 and consists of a gantry loaded drill press with RFID tag reader. The example drills a hole into a part, and then returns to HOME
+
+## Diagnostics with Colours
+
+![image](https://github.com/tommmooooooo/transline2003/assets/144595622/7b4c4c6e-112b-4dd8-a187-36b508c19a4f)
+
+In the above example, the following is displayed from the station
+
+1. The gantry has loaded the part, but is not being asked to load another part
+2. The clamps for the workpiece are clamped, and the valve for the clamp is still TRUE
+3. The RFID tag on the part has been "Read OK" and no further reading is requested
+4. The Spindle has been requested to start, but there is no feedback from the spindle drive. The spindle drive is displaying 0 RPM
+5. The coolant pump is switched OFF and there is no coolant flow on the coolant flow sensor
+6. The drill quill is Raised with the Raise valve turned TRUE
+
+From this information, it can be inferred there is a problem with the spindle drive not starting. At this point fault finding can continue(e.g. wiring, contactor broken, etc) while the workpiece has not been processed or affected.
+
+Once the fault has been rectified, the station can still be tested in manual mode by pressing the "Start" button on the spindle. The station can then process the station in manual, semi-auto or automatic modes.
+
+![image](https://github.com/tommmooooooo/transline2003/assets/144595622/6a7e4a35-aa0f-41e5-8024-638113e45a4d)
+
+
+
