@@ -1,3 +1,4 @@
+## About
 The MotionRow is the core of the machine. Each element of a machine can be described as a motion
 
 * Pneumatic/Hydraulic Cylinders
@@ -9,3 +10,38 @@ Every element can be described as being "Advanced" and its opposite function of 
 
 The PLC controls devices in the form of "Advanced" or "Returned" but custom text describing the logical function as "Clamp" or "Unclamp" can be entered
 
+## MotionRow Explanation
+![image](https://github.com/tommmooooooo/transline2003/assets/144595622/53dec710-7e84-4fde-bb48-ab7e58f57800)
+
+Each element of the motion is displayed as the motion row. From this view many status can be inferred as to the current station of the device performing the motion. On the above example for a clamp on a pneumatic cylinder, the following can be inferred
+
+* There is no power on either side of the valve
+* There is no feedback on either side of the mechanics, in terms of feedback switches.
+* There is no manual request on either side of the motion
+* The motion is not required to actuate for the next step in the process
+
+As each Motion changes state on the machine, the indicators on the MotionRow will change to display that state
+
+## Returned feedback switch with no Return actuator function
+![image](https://github.com/tommmooooooo/transline2003/assets/144595622/433b6d78-7bab-4410-baf0-de5efc8b2a2b)
+
+The motion is returned with a feedback switch, but there is no return actuation on a driving valve, e.g. pneumatic
+
+
+## Returned feedback switch with Return actuator function
+
+![image](https://github.com/tommmooooooo/transline2003/assets/144595622/24e0718b-07e5-476c-b07a-8b78176755de)
+
+This is the typical state a motion will be in when no task is being performed by the motion. The valve for return and the feedback switch are both TRUE
+
+## Returned feedback switch with Advance actuator function
+
+![image](https://github.com/tommmooooooo/transline2003/assets/144595622/1a583f80-c6f8-4ee1-af18-1f797e81b31a)
+
+This is the typical state a motion will be in when the cylinder is returned to its safe position, but either a manual or automatic request has started the motion to advance into the workpiece or next step in the process
+
+## Advance feedback switch with Advance actuator function
+
+![image](https://github.com/tommmooooooo/transline2003/assets/144595622/c97fbc10-9818-4e13-b032-5856346ad9ae)
+
+This is the typical state a motion will be in when the cylinder is advanced into the workpiece. Depending on the actuator type, it may be required to keep the actuator TRUE to keep the Advanced motion (Clamped)
