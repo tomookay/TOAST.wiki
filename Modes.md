@@ -1,6 +1,6 @@
 In a machine, the following Modes and Cycle types exist
 
-##Manual Mode
+## Manual Mode
 
 In this mode, any motion in the station can be advanced or returned. The motions are subject to the programmed interlocks. All motions can be performed manually in the correct order to test the motion to perform the entire process of the station.
 
