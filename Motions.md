@@ -57,3 +57,18 @@ This is a fault state with the machine in terms of sensor installation / alignme
 ![image](https://github.com/tommmooooooo/transline2003/assets/144595622/0a7a29a3-c4e9-43c1-92d5-a7e5f8f6c5a0)
 
 Each motion has a free text entry as %s to allow a value to be passed into the MotionRow. This could be a speed feedback in RPM, part type data from an RFID tag, temperature in C, fluid flow in liter/min, etc)
+
+## Prompting for next step in process
+
+![image](https://github.com/tommmooooooo/transline2003/assets/144595622/7198d92d-cb2a-4539-aa01-f6f0d7d8b9ef)
+
+If the row is programmed to have a prompt for the motion side (Advance or Return), then the indicator will display as the next motion to be pressed or the next step to be taken in semi-automatic or automatic mode without user involvement
+
+## Display of Interlock Satisfied
+
+![image](https://github.com/tommmooooooo/transline2003/assets/144595622/5c26ff9e-96a4-491f-b65e-805e35bf5677)
+
+If the row's motion interlock is satisfied for the motion, i.e. The motion is safe to perform, then the interlock triangle will be lit. It is likely that the interlock and prompt will be lit at similar times for a given process, but the distinction is that the interlock will stop machine damage for a given set of motion configurations and the prompt will be for completing the process. For example, it is possible to re-drill a hole, endlessly without damage to the part or machine, but the coolant must be on for any use of the drill.
+
+ 
+
