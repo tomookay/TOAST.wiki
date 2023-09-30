@@ -45,3 +45,9 @@ This is the typical state a motion will be in when the cylinder is returned to i
 ![image](https://github.com/tommmooooooo/transline2003/assets/144595622/c97fbc10-9818-4e13-b032-5856346ad9ae)
 
 This is the typical state a motion will be in when the cylinder is advanced into the workpiece. Depending on the actuator type, it may be required to keep the actuator TRUE to keep the Advanced motion (Clamped)
+
+## Advance feedback switch with Return feedback switch
+
+![image](https://github.com/tommmooooooo/transline2003/assets/144595622/64464d1a-ca34-497b-984d-53cfee2aba43)
+
+This is a fault state with the machine in terms of sensor installation / alignment. Because of the visual feedback, this fault state is communicated to the human operator/setter
