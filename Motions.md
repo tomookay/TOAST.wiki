@@ -51,3 +51,9 @@ This is the typical state a motion will be in when the cylinder is advanced into
 ![image](https://github.com/tommmooooooo/transline2003/assets/144595622/64464d1a-ca34-497b-984d-53cfee2aba43)
 
 This is a fault state with the machine in terms of sensor installation / alignment. Because of the visual feedback, this fault state is communicated to the human operator/setter
+
+## Free Text value feedback
+
+![image](https://github.com/tommmooooooo/transline2003/assets/144595622/0a7a29a3-c4e9-43c1-92d5-a7e5f8f6c5a0)
+
+Each motion has a free text entry as %s to allow a value to be passed into the MotionRow. This could be a speed feedback in RPM, part type data from an RFID tag, temperature in C, fluid flow in liter/min, etc)
