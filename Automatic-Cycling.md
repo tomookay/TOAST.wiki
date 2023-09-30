@@ -1,3 +1,4 @@
+## About
 It is possible to have an entire project with no Automatic Cycling logic. The machine can be manually controlled indefinitely with an operator performing the motions. When automatic cycling logic is written into the project, the Automatic Cycling state has to be started on the HMI with the "Start Auto Cycle" button on the right of the mode screen or the bottom footer buttons
 
 ![image](https://github.com/tommmooooooo/transline2003/assets/144595622/2d18e45f-9b2d-486a-9fe2-ee96fc612e04)
