@@ -66,7 +66,7 @@ If the row is programmed to have a prompt for the motion side (Advance or Return
 
 ## Display of Interlock Satisfied
 
-![image](https://github.com/tommmooooooo/transline2003/assets/144595622/5c26ff9e-96a4-491f-b65e-805e35bf5677)
+![image](https://github.com/tommmooooooo/transline2003/assets/144595622/8dfe19e5-3e65-4346-880e-6caf76f74646)
 
 If the row's motion interlock is satisfied for the motion, i.e. The motion is safe to perform, then the interlock triangle will be lit. It is likely that the interlock and prompt will be lit at similar times for a given process, but the distinction is that the interlock will stop machine damage for a given set of motion configurations and the prompt will be for completing the process. For example, it is possible to re-drill a hole, endlessly without damage to the part or machine, but the coolant must be on for any use of the drill.
 
