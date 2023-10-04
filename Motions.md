@@ -10,6 +10,8 @@ Every element can be described as being "Advanced" and its opposite function of 
 
 The PLC controls devices in the form of "Advanced" or "Returned" but custom text describing the logical function as "Clamp" or "Unclamp" can be entered
 
+# General
+
 ## MotionRow Explanation
 ![image](https://github.com/tommmooooooo/transline2003/assets/144595622/53dec710-7e84-4fde-bb48-ab7e58f57800)
 
@@ -71,4 +73,25 @@ If the row is programmed to have a prompt for the motion side (Advance or Return
 If the row's motion interlock is satisfied for the motion, i.e. The motion is safe to perform, then the interlock triangle will be lit. It is likely that the interlock and prompt will be lit at similar times for a given process, but the distinction is that the interlock will stop machine damage for a given set of motion configurations and the prompt will be for completing the process. For example, it is possible to re-drill a hole, endlessly without damage to the part or machine, but the coolant must be on for any use of the drill.
 
  
+# Row Configuration
+
+Each MotionRow can be configured to display part, or all of the elements within the row. This is performed by use of the enum in the input pin of the FB_HMI_Control FB.
+
+![image](https://github.com/tomookay/transline2003/assets/144595622/e5342a53-550e-4cdd-912e-6e403d52e180)
+
+Examples of Row usage
+
+![image](https://github.com/tomookay/transline2003/assets/144595622/f9b29930-7ce7-4dfa-8a2c-8c4fd6e67b1b)
+
+By listing rows in such a way, more complex motions and their complete status can be displayed that does not contain relevant elements if two rows were used, e.g.
+
+* Cylinders with dual advance switches
+* Servo drives moving to positions which are all advanced from .HOME
+* Robot motions that do not have a returned position
+* Motions with multiple positions that do not involve a move to returned
+* proportional cylinders that have multiple positions
+* Critical process values from a servo drive from a single motion, e.g. mm and kN can be displayed in a separate motion row as the motion
+
+
+
 
