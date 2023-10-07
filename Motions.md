@@ -92,6 +92,14 @@ By listing rows in such a way, more complex motions and their complete status ca
 * proportional cylinders that have multiple positions
 * Critical process values from a servo drive from a single motion, e.g. mm and kN can be displayed in a separate motion row as the motion
 
+## Manual Axis Motion
 
+It is possible to move each servo / NC axis configured in a given system by use of the manual axis screen.
+
+![asdasda](https://github.com/tomookay/transline2003/assets/144595622/5631bae5-641f-4ff9-b616-462eba87ba14)
+
+The axis, motion type, speeds, etc can be selected by the use of a special motionRow instance on the screen
+
+The moveAbs/moveRel, moveJog will be connected to the NC logic for each drive elsewhere in the program
 
 
