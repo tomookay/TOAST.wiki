@@ -14,7 +14,7 @@ More Languages can be added, but the LanguageLocation ENUM (line location within
 
 ![image](https://github.com/tomookay/transline2003/assets/144595622/d003d56f-78c0-467c-add0-129bb79d2499)
 
-All of the messages present in the XAE are copied to the PLC on the activation of a project. If the PLC is not connected to the XAE, they will have to be copied across manually.
+All of the messages present in the XAE are copied to the PLC on the activation of a project. If the PLC is not connected to the XAE, they will have to be copied across manually to the XAR
 
 ![image](https://github.com/tomookay/transline2003/assets/144595622/8d83c7f2-17b8-40bb-89a4-86b746a21f1e)
 
