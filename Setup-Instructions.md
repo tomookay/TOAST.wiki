@@ -80,8 +80,8 @@ Many machines exist with fault messages that could be described as "beyond unacc
 
 A fault message must convey the following;
 1.  ${\color{red}What\space is\space at\space fault}$
-2.  ${\color{orange}What\space the\space reference\space in\space the\space supplied\space schematics}$
-3.  ${\color{yellow}What\space the\space rectification\space means\space are}$
+2.  ${\color{yellow}What\space the\space reference\space in\space the\space supplied\space schematics}$
+3.  ${\color{orange}What\space the\space rectification\space means\space are}$
 
 Don't
 _* Fault_
