@@ -78,16 +78,19 @@ Station 1, Row 1 and Row 2 will appear in the above messages and can be edited f
 ### Advice on Fault Messages
 Many machines exist with fault messages that could be described as "beyond unacceptable". From the Venture 'Problem Light' to equality lazy and unimaginative fault messages as follows....
 
+Don't Do This
+* Fault
+* Cylinder Fault
+* Clamp Fault
+* Clamps
+
+
 A fault message must convey the following;
 1.  ${\color{red}What\space is\space at\space fault}$
 2.  ${\color{yellow}What\space the\space reference\space in\space the\space supplied\space schematics}$
-3.  ${\color{orange}What\space the\space rectification\space means\space are}$
+3.  ${\color{orange}What\space the\space fault\space is\space}$
 
-Don't
-_* Fault_
-_* Cylinder Fault_
-_* Clamp Fault_
-_* Clamps_
+
 
 Therefore a worthwhile message would contain the following
 
