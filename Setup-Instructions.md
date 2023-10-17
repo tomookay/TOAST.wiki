@@ -74,6 +74,27 @@ Each message exists for every row, so it is possible to not enter any message te
 
 Station 1, Row 1 and Row 2 will appear in the above messages and can be edited freely.
 
+
+### Advice on Fault Messages
+Many machines exist with fault messages that could be described as "beyond unacceptable". From the Venture 'Problem Light' to equality lazy and unimaginative fault messages as follows....
+
+A fault message must convey the following;
+1.  ${\color{red}What\space is\space at\space fault}$
+2.  ${\color{orange}What\space the\space reference\space in\space the\space supplied\space schematics}$
+3.  ${\color{yellow}What\space the\space rectification\space means\space are}$
+
+Don't
+_* Fault_
+_* Cylinder Fault_
+_* Clamp Fault_
+_* Clamps_
+
+Therefore a worthwhile message would contain the following
+
+${\color{red}Clamp\space Cylinder\space A1}$ ${\color{orange}Failed\space To\space Advance}$ ${\color{yellow}Check\space EFA++Drill=Clamp-KA1, QA1}$
+
+It should not be a priority for a programmer to drive for endless hours and perhaps halfway across the planet to point out to the customer on his site; "what we really means _is_" and should be considered a personal failure for a programmer
+
 ## Motion Interlocks
 
 Each motion row's interlocks can be entered in the below rungs for advance and return. The interlocks will drive the indicator on the motion row and inhibit the motion if the button is pressed. The interlocks are generally for any motion in any state that would cause machine damage if it were to be pressed.
