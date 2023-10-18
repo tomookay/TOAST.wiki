@@ -96,7 +96,7 @@ Therefore a worthwhile message would contain the following
 
 ${\color{red}Clamp\space Cylinder\space A1}$ ${\color{orange}Failed\space To\space Advance}$ ${\color{yellow}Check\space EFA++Drill=Clamp-KA1, QA1}$
 
-It should not be a priority for a programmer to drive for endless hours and perhaps halfway across the planet to point out to the customer on his site; "what we really means _is_" and should be considered a personal failure for a programmer
+It should not be a priority for a programmer to drive for endless hours and perhaps halfway across the planet to point out to the customer on his site; "what we really meant _**was**_" and should be considered a personal failure for a programmer
 
 ## Motion Interlocks
 
