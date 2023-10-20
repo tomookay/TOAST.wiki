@@ -4,8 +4,68 @@
 
 For a given process, it should be split into stations and then groups of motions. For an indexing rotary machine with distinct stations, e.g. Camco https://www.destaco.com/rotary-positioning/mechanical-indexers/mechanical-rotary-indexers-rd.html each position would have its own station from 1-6
 
+#  General Instructions
 
+1. Decide on how many stations exist (1 to 6)
+a. write station names e.g. "Load" "Robot" "Test" "Press" "Camera", etc and enter them into "StationNames" text list
 
+![image](https://github.com/tomookay/transline2003/assets/144595622/34f869c4-272a-4db0-9387-87b60cba65ba)
+
+b. enable logic for each stations (WIP)
+2.
+a. For each station, and for each MotionRow, enter the inputs and outputs required, and/or enter complex logic for an external device, e.g. servo drive, camera, etc
+
+![image](https://github.com/tomookay/transline2003/assets/144595622/42e843b1-3875-4d9c-a8a1-3aa1def68d86)
+
+The IO is pre-mapped for a basic cylinder and only requires mapping to the I/o module
+
+![image](https://github.com/tomookay/transline2003/assets/144595622/2a11084f-4d28-4b61-8dbe-3c1af212e803)
+![image](https://github.com/tomookay/transline2003/assets/144595622/2e833820-762e-4832-b39a-6e339f1fd0ca)
+
+b. Enter the interlocks and prompt, if required
+
+c. Enter the text for the MotionRows in the MotionRowText TextList
+
+![image](https://github.com/tomookay/transline2003/assets/144595622/d196e5d3-495e-464f-b511-76aa7e886c0f)
+
+The texts are split for 20 rows per motion line starting from 10000
+
+10000 for station 1
+20000 for station 2
+30000 for station 3
+40000 for station 4
+50000 for station 5
+60000 for station 6
+
+If it not known where the text exists for a given row, the project and be run on the XAE and the displayed number checked in the MotionRowText listing
+
+3. 
+a. Enter the alarm text for each Motion called in the station(s)
+
+![image](https://github.com/tomookay/transline2003/assets/144595622/e67f1183-8e44-412d-8207-846770078ce5)
+
+![image](https://github.com/tomookay/transline2003/assets/144595622/29b9e6ef-f591-4600-96e9-66cb1ece01d7)
+
+4. Enter logic for power on, enable contactors, etc in the Mc (machine) section also referred to as station 0
+
+5. commissioning motion
+
+At this point, it should be possible to actuate each motion in turn, depending if the above steps were skipped or not, therefor it is possible to check the process and message of each motionrow in isolation of other motions (functions of groups) on the machine in question
+
+6. Automatic cycle logic
+
+It is possible to get to this point in the machine's build/commissioning project without requiring any automatic sequencing logic, thus time can be saved and the process confirmed before time is committed to writing automatic logic. In the past, some people have attached SFC logic to call each step, but this is not required
+
+To connect MotionRows together in automatic mode. Connect the .qAdvanced or .qReturned to the input of the next motion block, as required in the sequence
+
+![image](https://github.com/tomookay/transline2003/assets/144595622/cabedf1d-68d6-4049-bceb-2448dde0ed4f)
+
+This has the effect of automaticly linking the functions, for example;
+"The Gantry has loaded the machine AND in auto cycling mode, Clamp the part"
+
+The automatic function will only occur when the station is in "AutoCycling" mode. If the station is continued by an operator in manual mode, the above logic will _**continue **_ from the correct programmed state, and so, no SFC is needed
+
+# Further Infomation
 ## Services
 
 For power services, e.g. pneumatic, hydraulic, electrical enabling should be entered into the base station (Mc_xxxxxx) as the services could be common for the global machine
