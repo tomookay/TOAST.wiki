@@ -30,12 +30,12 @@ c. Enter the text for the MotionRows in the MotionRowText TextList
 
 The texts are split for 20 rows per motion line starting from 10000
 
-10000 for station 1
-20000 for station 2
-30000 for station 3
-40000 for station 4
-50000 for station 5
-60000 for station 6
+* 10000 for station 1
+* 20000 for station 2
+* 30000 for station 3
+* 40000 for station 4
+* 50000 for station 5
+* 60000 for station 6
 
 If it not known where the text exists for a given row, the project and be run on the XAE and the displayed number checked in the MotionRowText listing
 
@@ -44,6 +44,8 @@ If it not known where the text exists for a given row, the project and be run on
 ![image](https://github.com/tomookay/transline2003/assets/144595622/e67f1183-8e44-412d-8207-846770078ce5)
 
 ![image](https://github.com/tomookay/transline2003/assets/144595622/29b9e6ef-f591-4600-96e9-66cb1ece01d7)
+
+Each Alarm group for a MotionRow is grouped into slots of 10. 5 are reserved for the motion block and the remaining 5 are free to use
 
 4. Enter logic for power on, enable contactors, etc in the Mc (machine) section also referred to as station 0
 
