@@ -39,8 +39,7 @@ The texts are split for 20 rows per motion line starting from 10000
 
 If it not known where the text exists for a given row, the project and be run on the XAE and the displayed number checked in the MotionRowText listing
 
-3. 
-a. Enter the alarm text for each Motion called in the station(s)
+3. a. Enter the alarm text for each Motion called in the station(s)
 
 ![image](https://github.com/tomookay/transline2003/assets/144595622/e67f1183-8e44-412d-8207-846770078ce5)
 
@@ -48,7 +47,7 @@ a. Enter the alarm text for each Motion called in the station(s)
 
 4. Enter logic for power on, enable contactors, etc in the Mc (machine) section also referred to as station 0
 
-5. commissioning motion
+5. Commissioning motion
 
 At this point, it should be possible to actuate each motion in turn, depending if the above steps were skipped or not, therefor it is possible to check the process and message of each motionrow in isolation of other motions (functions of groups) on the machine in question
 
@@ -65,7 +64,7 @@ This has the effect of automaticly linking the functions, for example;
 
 The automatic function will only occur when the station is in "AutoCycling" mode. If the station is continued by an operator in manual mode, the above logic will _**continue **_ from the correct programmed state, and so, no SFC is needed
 
-# Further Infomation
+# Further Information
 ## Services
 
 For power services, e.g. pneumatic, hydraulic, electrical enabling should be entered into the base station (Mc_xxxxxx) as the services could be common for the global machine
