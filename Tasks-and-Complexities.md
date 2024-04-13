@@ -14,7 +14,7 @@ Each of the constituent parts of the product (the watch) is made from known boun
 
 Thus, each of the products can be described as having multiple tasks in their recipe, which is first selected from a predetermined file and then processed by the machine to assemble the required parts.
 
-### Recipe Table
+### First Recipe Table
 |Complexity Number | Frame Colour | Strap Material | numerals | packaging |
 |-                 | ----------   | -------------- | -------- | --------- |
 |1                 | gold         | leather        | roman    | blue box  |
@@ -66,7 +66,7 @@ Using this method, it is possible for the machine to create new products based o
 For example, if a new product can be selected from existing complexities, then the machine can create the new product, without re-tooling the machine.
 A new product consisting of a gold frame, with a fabric strap, with numeric numerals in a green box can be defined;
 
-### Recipe Table
+### Updated Recipe Table
 |Complexity Number | Frame Colour | Strap Material | numerals | packaging |
 |-                 | ----------   | -------------- | -------- | --------- |
 |1                 | gold         | leather        | roman    | blue box  |
@@ -79,6 +79,10 @@ The new file will look as below:
 ![image](https://github.com/tomookay/TOAST/assets/144595622/623edee6-9953-484a-a9ed-4a4270adb738)
 
 This file is then sent to the C:\PLC\Complexity folder of the PLC's hard drive. 
+
+![image](https://github.com/tomookay/TOAST/assets/144595622/4f66aa58-cf93-46ae-b39a-75943e981e9a)
+
+
 
 If a new platen with an RFID tag part type of "4" exists and is inserted into the machine, the machine will then create a watch using the sum of the existing part types
 
