@@ -104,7 +104,7 @@ The moveAbs/moveRel, moveJog will be connected to the NC logic for each drive el
 
 ## Adding Text
 
-It is possible to add text into the header comment and add the desired text for the MotionRow in the XML as below. The TOAST-ImportTool can then read the project and then create a new MotionRowText.TcTLO file that can be read by the XAE. In all MotionRow functions in the template, all the XML is pre-existing. Only the text has to be edited. Do not alter the Station Number or Motion Row Number from the intended station/Row. The <ManSeq> tags are non-functional currently.
+It is possible to add text into the header comment and add the desired text for the MotionRow in the XML as below. The TOAST-ImportTool can then read the project and then create a new MotionRowText.TcTLO file that can be read by the XAE. In all MotionRow functions in the template, all the XML is pre-existing. Only the text has to be edited. Do not alter the Station Number or Motion Row Number from the intended station/Row. The ManSeq tags are non-functional currently.
 
 ![image](https://github.com/tomookay/TOAST/assets/144595622/f36ae327-256d-46ef-ac4c-796970a3b4b3)
 
