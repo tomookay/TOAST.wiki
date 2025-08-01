@@ -4,6 +4,10 @@
 
 For a given process, it should be split into stations and then groups of motions. For an indexing rotary machine with distinct stations, e.g. Camco https://www.destaco.com/rotary-positioning/mechanical-indexers/mechanical-rotary-indexers-rd.html each position would have its own station from 1-6
 
+#  Before Writing Software
+
+- Read "Pre‐Software Fact Finding Work" page on wiki
+
 #  Template Setup
 - Read FC_Setup.TcPOU and alter the TRUE/FALSE as as required
 
