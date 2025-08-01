@@ -1,6 +1,6 @@
 As a proper workflow for developing automation software, its only really worth starting when all elements are known upfront. 
 
-The best starting point for this style of software is to produce a summation document, which details two main partso
+The best starting point for this style of software is to produce a summation document, which details two main parts;
 * The manual rows directly from the IO listing
 * Building on from the manual rows, the auto sequence that was documented from the project.
 
