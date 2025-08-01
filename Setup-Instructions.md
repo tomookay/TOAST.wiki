@@ -10,11 +10,13 @@ For a given process, it should be split into stations and then groups of motions
 #  General Instructions
 
 1. Decide on how many stations exist (1 to 6)
+
 a. write station names e.g. "Load" "Robot" "Test" "Press" "Camera", etc and enter them into "StationNames" text list
 
 ![image](https://github.com/tomookay/transline2003/assets/144595622/34f869c4-272a-4db0-9387-87b60cba65ba)
 
 b. enable logic for each stations (WIP)
+
 2.
 a. For each station, and for each MotionRow, enter the inputs and outputs required, and/or enter complex logic for an external device, e.g. servo drive, camera, etc
 
