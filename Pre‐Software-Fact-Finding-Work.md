@@ -6,6 +6,6 @@ The best starting point for this style of software is to produce a summation doc
 
 Such a plan can be made in excel as shown;
 
-<img width="899" height="880" alt="image" src="https://github.com/user-attachments/assets/165a4c67-d519-42aa-a5d4-e52ce43a51b0" />
+<img width="890" height="905" alt="image" src="https://github.com/user-attachments/assets/a26695e3-8e9d-47ab-adb0-19701ee19646" />
 
 If such a plan cannot be made, then it is likley the detail design work has not yet been completed so that no software can be written
