@@ -146,13 +146,14 @@ Station 1, Row 1 and Row 2 will appear in the above messages and can be edited f
 
 
 ### Advice on Fault Messages
-Many machines exist with fault messages that could be described as "beyond unacceptable". From the Venture 'Problem Light' to equality lazy and unimaginative fault messages as follows....
+Many machines exist with fault messages that could be described as "beyond unacceptable". From the Venture 'Problem Light' to equally lazy and unimaginative fault messages as follows....
 
 Don't Do This
-* Fault
-* Cylinder Fault
-* Clamp Fault
-* Clamps
+* "Fault"
+* "Cylinder Fault"
+* "Clamp Fault"
+* "Clamps"
+* Refer to somthing with a verb tense "new" or "old", e.g. "New Water Pump", "Old Clamps"
 
 
 A fault message must convey the following;
