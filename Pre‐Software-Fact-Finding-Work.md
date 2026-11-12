@@ -22,3 +22,4 @@ also the absolute idents can be displayed on the manual screen, so a motions sen
 <img width="623" height="466" alt="image" src="https://github.com/user-attachments/assets/a5875c04-5486-4c3b-b5df-c6ade4339a39" />
 
 
+Dont forget, use the import tool (https://github.com/tomookay/TOAST-ImportTool) to automate the process of importing messages
